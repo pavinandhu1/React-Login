@@ -1,0 +1,394 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17133d, #5540a5);
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+    color: #6546c5;
+    margin-bottom: 30px;
+}
+
+.login-card h1 {
+    color: #25213d;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #6546c5;
+}
+
+.login-card button,
+.dashboard button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #6546c5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-card button:hover,
+.dashboard button:hover {
+    background: #49319b;
+}
+
+.login-card .error-message {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.dashboard {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    padding: 20px;
+}
+
+.dashboard button {
+    max-width: 200px;
+}
+
+
+/* ===== NOVASPACE DASHBOARD ===== */
+
+.nova-dashboard {
+    min-height: 100vh;
+    background: #f8f6ff;
+    font-family: Arial, sans-serif;
+    color: #241b55;
+}
+
+/* Header */
+
+.nova-header {
+    background: linear-gradient(90deg, #49258c, #24145b);
+    color: white;
+    padding: 18px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nova-header h2 {
+    font-size: 26px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile span {
+    background: #ffffff;
+    color: #5936a8;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Main Content */
+
+.dashboard-content {
+    width: 94%;
+    max-width: 1450px;
+    margin: 25px auto;
+}
+
+/* Welcome Banner */
+
+.welcome-banner {
+    background: linear-gradient(110deg, #e4d5ff, #bba1ff, #7950dc);
+    border-radius: 18px;
+    padding: 45px;
+    min-height: 250px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.welcome-text {
+    max-width: 600px;
+}
+
+.welcome-text h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.welcome-text h1 span {
+    color: #6535c7;
+}
+
+.welcome-text p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.space-art {
+    font-size: 85px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.planet {
+    animation: float 3s ease-in-out infinite;
+}
+
+.laptop {
+    font-size: 100px;
+}
+
+.star {
+    color: white;
+    font-size: 40px;
+}
+
+/* Overview */
+
+.section-title {
+    margin: 28px 0 18px;
+    font-size: 24px;
+}
+
+.overview-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.overview-card {
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e3d9ff;
+    min-height: 170px;
+    transition: transform 0.3s;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+}
+
+.overview-card h3 {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.overview-card h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.overview-card p {
+    color: #514878;
+}
+
+.card-icon {
+    font-size: 30px;
+}
+
+/* Different Card Backgrounds */
+
+.purple-card {
+    background: linear-gradient(135deg, #f1e8ff, #dfd0ff);
+}
+
+.green-card {
+    background: linear-gradient(135deg, #e3f9f3, #c4eee5);
+}
+
+.orange-card {
+    background: linear-gradient(135deg, #fff1e6, #ffdfc5);
+}
+
+.blue-card {
+    background: linear-gradient(135deg, #e8edff, #cddaff);
+}
+
+/* About NovaSpace */
+
+.about-banner {
+    margin-top: 30px;
+    padding: 35px 45px;
+    border-radius: 18px;
+    background: linear-gradient(110deg, #eee5ff, #c9adff, #8757e8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.about-text {
+    max-width: 550px;
+}
+
+.about-text h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #5630aa;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.explore-button {
+    margin-top: 20px;
+    padding: 13px 22px;
+    background: #6535c7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.rocket-art {
+    font-size: 110px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Logout */
+
+.logout-section {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+.logout-button {
+    background: #6032bd;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.logout-button:hover,
+.explore-button:hover {
+    background: #43218f;
+}
+
+/* Animation */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 850px) {
+
+    .overview-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-text h1 {
+        font-size: 28px;
+    }
+
+    .space-art {
+        font-size: 50px;
+    }
+
+    .laptop {
+        font-size: 60px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .welcome-banner,
+    .about-banner {
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .welcome-text h1 {
+        font-size: 25px;
+    }
+
+    .welcome-text p,
+    .about-text p {
+        font-size: 16px;
+    }
+
+    .overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .rocket-art {
+        font-size: 75px;
+        align-self: center;
+    }
+
+}
