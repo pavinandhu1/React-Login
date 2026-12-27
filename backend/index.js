@@ -39,6 +39,4 @@ app.get("/", function(req, res) {
     res.send("Welcome to NovaSpace");
 });
 
-app.listen(5000, function() {
-    console.log("Server is running on port 5000");
-});
+module.exports = app;
